@@ -1,0 +1,50 @@
+AI Programme Manager / AI Delivery Lead
+Meridian AI — London, UK (Hybrid, 3 days on-site) | Permanent | £90,000–£115,000 + equity
+
+ABOUT MERIDIAN AI
+
+Meridian AI is a Series B enterprise AI platform company building intelligent automation and decision-support systems for financial services, healthcare, and logistics. We are scaling rapidly following our £40M raise and are embedding agentic AI capabilities across our core product suite. We are a 180-person company that moves fast, ships frequently, and operates with high autonomy and accountability.
+
+THE ROLE
+
+We are hiring an AI Programme Manager to own the end-to-end delivery of our AI product and infrastructure initiatives. This is not a traditional PMO role — you will be a delivery leader who sits at the intersection of AI engineering, product, data science, and commercial stakeholders. You will drive the roadmap execution for our agentic AI platform, coordinate multi-team delivery across our London and Bangalore engineering hubs, and be the primary accountability point for AI programme health across the business.
+
+You will work directly with the Chief Product Officer and VP of Engineering and will be expected to contribute meaningfully to how we think about AI delivery governance, risk frameworks, and responsible AI practices.
+
+KEY RESPONSIBILITIES
+
+- Own end-to-end delivery of 3–5 concurrent AI product and infrastructure programmes, from discovery through production deployment
+- Define and maintain programme roadmaps, milestones, and dependency maps across engineering, data science, and product streams
+- Lead cross-functional programme governance including sprint reviews, steering committees, and executive reporting
+- Identify, escalate, and resolve delivery risks, blockers, and interdependencies proactively
+- Work closely with AI engineers, ML scientists, and data platform teams to understand technical constraints and translate them into delivery plans
+- Establish and continuously improve AI delivery frameworks, including responsible AI checkpoints, model governance gates, and incident response playbooks
+- Partner with commercial and customer success teams to manage stakeholder expectations and communicate programme status
+- Drive adoption of agentic AI tooling internally, coaching teams on effective use of AI-assisted workflows
+- Contribute to hiring and onboarding of delivery professionals as the programme function scales
+- Maintain a risk register, RAID log, and programme documentation to a high standard
+
+ESSENTIAL REQUIREMENTS
+
+- 7+ years of experience in programme or project delivery in technology or product organisations
+- Demonstrated experience delivering AI, ML, or data platform initiatives end-to-end
+- Strong understanding of the AI/ML development lifecycle — from data acquisition and model development through evaluation, deployment, and monitoring
+- Experience managing cross-functional, geographically distributed teams
+- Proficiency with agile delivery methodologies (Scrum, Kanban, SAFe or equivalent)
+- Excellent stakeholder management skills, including executive-level communication
+- Experience producing and maintaining programme artefacts: roadmaps, RAID logs, steering packs
+- Comfortable working in ambiguous, high-growth environments where processes are being built rather than inherited
+- Track record of proactive risk identification and mitigation
+
+NICE TO HAVE
+
+- CPMAI, PMP, PRINCE2, APM PMQ, or equivalent programme management certification
+- Hands-on experience with LLM-based applications, agentic frameworks (LangChain, AutoGen, CrewAI), or RAG pipelines
+- Experience with DevOps or platform engineering practices (CI/CD, infrastructure as code, observability)
+- Familiarity with responsible AI frameworks, AI governance standards, or model risk management
+- Background in financial services, healthcare, or regulated industries
+- Experience in a Series A–C startup environment
+
+WORKING AT MERIDIAN AI
+
+We value candour over politics, shipping over planning, and curiosity over credentials. Our delivery team is small and high-impact — you will have real ownership, not just coordination. We have a generous L&D budget (£3,000/year), 30 days holiday, hybrid working, and a culture that takes psychological safety seriously. We move fast but we do not cut corners on quality or responsibility.

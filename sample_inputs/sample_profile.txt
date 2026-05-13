@@ -1,0 +1,66 @@
+ALEX MORGAN
+alex.morgan@email.com | London, UK | linkedin.com/in/alexmorgan-tech
+
+PROFESSIONAL SUMMARY
+
+Senior IT professional with 15 years of experience spanning DevOps engineering, SRE, platform delivery, and technical programme coordination. CPMAI certified. Currently transitioning focus toward AI programme management, underpinned by hands-on coordination of an internal agentic AI proof-of-concept and completion of structured AI project management training. Known for bridging technical and business stakeholders, reducing operational noise, and delivering reliable infrastructure at scale.
+
+EXPERIENCE
+
+Senior Site Reliability Engineer → SRE Lead
+GlobalPay Systems | London, UK | Jan 2019 – Present
+
+- Led SRE function for a payment processing platform processing £2.4B annually across 14 countries, managing a team of 6 engineers
+- Drove adoption of SLO/SLI framework across 11 production services, reducing P1 incidents by 34% over 18 months
+- Coordinated company's first internal agentic AI proof-of-concept: a LangChain-based autonomous monitoring agent that triaged alerts, queried runbooks, and drafted Slack incident summaries — reduced MTTR by ~22% in pilot environment
+- Owned the on-call programme redesign: restructured rotation, introduced blameless post-mortems, and reduced engineer on-call fatigue (measured via quarterly surveys) by 41%
+- Managed relationships with 4 third-party infrastructure vendors and led annual contract renegotiations, achieving 18% cost reduction in cloud spend
+- Represented SRE function in monthly engineering leadership meetings and quarterly board-level operational reviews
+- Directed migration of legacy monitoring stack (Nagios → Prometheus/Grafana), reducing alert noise by 68% and improving mean detection time by 4 minutes
+- Mentored 3 junior engineers who were promoted to mid-level within 18 months
+
+DevOps Engineer
+DataBridge UK | London, UK | Mar 2015 – Dec 2018
+
+- Built and maintained CI/CD pipelines for 8 microservices using Jenkins, later migrated to GitHub Actions
+- Implemented infrastructure-as-code strategy (Terraform) across AWS environments, enabling zero-downtime deployments
+- Collaborated with product and QA teams to define deployment readiness criteria and release gates
+- Introduced feature-flag framework that allowed 6 product teams to decouple releases from deployments
+- Worked with security team to embed SAST/DAST tooling into the delivery pipeline — reduced mean time to remediate vulnerabilities from 47 days to 11 days
+
+Infrastructure Engineer
+Hartwell & Sons IT Services | Birmingham, UK | Sep 2011 – Feb 2015
+
+- Managed on-premise server estate and VMware virtualisation environment for 3 mid-market clients
+- Delivered ITIL-aligned incident, change, and problem management processes
+- Led office network migration for a 400-user site with zero business-day downtime
+- First point of contact for technical escalations from helpdesk teams
+
+CERTIFICATIONS & EDUCATION
+
+- CPMAI (Certified Professional in AI Management and Innovation) — Cognilytica, 2024
+- AWS Certified Solutions Architect – Associate, 2021
+- Google Cloud Professional Cloud Architect, 2023
+- CKA (Certified Kubernetes Administrator), 2020
+- ITIL 4 Foundation, 2019
+- BSc Computer Science (2:1) — University of Birmingham, 2011
+
+AI & MACHINE LEARNING EXPOSURE
+
+- Coordinated end-to-end delivery of an internal LangChain agentic AI POC: defined scope, facilitated sprint planning with ML engineers, managed stakeholder demos, produced delivery documentation and retrospective report
+- Completed CPMAI certification covering AI project lifecycle, responsible AI, model risk, data governance, and AI strategy frameworks
+- Attended 2024 Applied AI Summit (London); workshops on LLMOps, RAG system architecture, and enterprise AI governance
+- Personal study: completed fast.ai Practical Deep Learning course; experimented with Ollama and open-source LLM deployment
+- Familiar with concepts: prompt engineering, RAG pipelines, vector databases, model evaluation, AI observability
+
+SKILLS
+
+Technical: Python (intermediate), Terraform, Kubernetes, Prometheus/Grafana, GitHub Actions, Jenkins, AWS, GCP, Docker, Linux
+Delivery: Agile/Scrum, Kanban, RAID logging, stakeholder management, roadmap planning, sprint facilitation, vendor management
+Leadership: Team management (up to 6 direct reports), hiring, mentoring, incident command, executive reporting
+
+INTERESTS & ACTIVITIES
+
+- Active member of London AI & ML Practitioners meetup group
+- Volunteer coach at Code Your Future (teaching Python fundamentals to refugees and asylum seekers)
+- Building a personal project: AI-powered job application intelligence tool using Anthropic API and Streamlit
